@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOST Landings — 30 вариантов</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 600;
+            color: #111;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+        }
+
+        .card-number {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .card-content {
+            flex: 1;
+        }
+
+        .card-title {
+            font-weight: 500;
+            color: #111;
+            margin-bottom: 4px;
+        }
+
+        .card-colors {
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        /* Светлые темы */
+        .card[data-theme="light"] .card-number {
+            background: #f0f0f0;
+            color: #333;
+        }
+
+        /* Тёмные темы */
+        .card[data-theme="dark"] .card-number {
+            background: #1a1a1a;
+            color: #fff;
+        }
+
+        /* Особые */
+        .card[data-theme="special"] .card-number {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+        }
+
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BOOST Landings</h1>
+        <p class="subtitle">30 уникальных вариантов лендинга</p>
+
+        <div class="grid">
+            <a href="v1/" class="card" data-theme="light">
+                <div class="card-number">01</div>
+                <div class="card-content">
+                    <div class="card-title">Чистый белый</div>
+                    <div class="card-colors">Inter, #2563eb</div>
+                </div>
+            </a>
+
+            <a href="v2/" class="card" data-theme="light">
+                <div class="card-number">02</div>
+                <div class="card-content">
+                    <div class="card-title">Тёплый бежевый</div>
+                    <div class="card-colors">Georgia, #8b6914</div>
+                </div>
+            </a>
+
+            <a href="v3/" class="card" data-theme="light">
+                <div class="card-number">03</div>
+                <div class="card-content">
+                    <div class="card-title">Светло-серый</div>
+                    <div class="card-colors">Roboto, #555555</div>
+                </div>
+            </a>
+
+            <a href="v4/" class="card" data-theme="light">
+                <div class="card-number">04</div>
+                <div class="card-content">
+                    <div class="card-title">Мятный свежий</div>
+                    <div class="card-colors">Open Sans, #2e7d32</div>
+                </div>
+            </a>
+
+            <a href="v5/" class="card" data-theme="light">
+                <div class="card-number">05</div>
+                <div class="card-content">
+                    <div class="card-title">Лавандовый</div>
+                    <div class="card-colors">Poppins, #7b1fa2</div>
+                </div>
+            </a>
+
+            <a href="v6/" class="card" data-theme="light">
+                <div class="card-number">06</div>
+                <div class="card-content">
+                    <div class="card-title">Персиковый</div>
+                    <div class="card-colors">Nunito, #e65100</div>
+                </div>
+            </a>
+
+            <a href="v7/" class="card" data-theme="light">
+                <div class="card-number">07</div>
+                <div class="card-content">
+                    <div class="card-title">Голубой корпоративный</div>
+                    <div class="card-colors">Arial, #1976d2</div>
+                </div>
+            </a>
+
+            <a href="v8/" class="card" data-theme="light">
+                <div class="card-number">08</div>
+                <div class="card-content">
+                    <div class="card-title">Розовый мягкий</div>
+                    <div class="card-colors">Quicksand, #c2185b</div>
+                </div>
+            </a>
+
+            <a href="v9/" class="card" data-theme="light">
+                <div class="card-number">09</div>
+                <div class="card-content">
+                    <div class="card-title">Жёлтый энергичный</div>
+                    <div class="card-colors">Montserrat, #111111</div>
+                </div>
+            </a>
+
+            <a href="v10/" class="card" data-theme="light">
+                <div class="card-number">10</div>
+                <div class="card-content">
+                    <div class="card-title">Зелёный природный</div>
+                    <div class="card-colors">Lato, #388e3c</div>
+                </div>
+            </a>
+
+            <a href="v11/" class="card" data-theme="light">
+                <div class="card-number">11</div>
+                <div class="card-content">
+                    <div class="card-title">Оранжевый startup</div>
+                    <div class="card-colors">Rubik, #ff9800</div>
+                </div>
+            </a>
+
+            <a href="v12/" class="card" data-theme="light">
+                <div class="card-number">12</div>
+                <div class="card-content">
+                    <div class="card-title">Красный акцент</div>
+                    <div class="card-colors">Source Sans Pro, #e53935</div>
+                </div>
+            </a>
+
+            <a href="v13/" class="card" data-theme="light">
+                <div class="card-number">13</div>
+                <div class="card-content">
+                    <div class="card-title">Бирюзовый</div>
+                    <div class="card-colors">Work Sans, #00bcd4</div>
+                </div>
+            </a>
+
+            <a href="v14/" class="card" data-theme="light">
+                <div class="card-number">14</div>
+                <div class="card-content">
+                    <div class="card-title">Индиго</div>
+                    <div class="card-colors">IBM Plex Sans, #3f51b5</div>
+                </div>
+            </a>
+
+            <a href="v15/" class="card" data-theme="light">
+                <div class="card-number">15</div>
+                <div class="card-content">
+                    <div class="card-title">Коралловый</div>
+                    <div class="card-colors">DM Sans, #ff7043</div>
+                </div>
+            </a>
+
+            <a href="v16/" class="card" data-theme="dark">
+                <div class="card-number">16</div>
+                <div class="card-content">
+                    <div class="card-title">Тёмно-синий</div>
+                    <div class="card-colors">Inter, #4fc3f7</div>
+                </div>
+            </a>
+
+            <a href="v17/" class="card" data-theme="dark">
+                <div class="card-number">17</div>
+                <div class="card-content">
+                    <div class="card-title">Графитовый</div>
+                    <div class="card-colors">Roboto, #ffffff</div>
+                </div>
+            </a>
+
+            <a href="v18/" class="card" data-theme="dark">
+                <div class="card-number">18</div>
+                <div class="card-content">
+                    <div class="card-title">Тёмно-зелёный</div>
+                    <div class="card-colors">Space Grotesk, #4caf50</div>
+                </div>
+            </a>
+
+            <a href="v19/" class="card" data-theme="dark">
+                <div class="card-number">19</div>
+                <div class="card-content">
+                    <div class="card-title">Тёмно-фиолетовый</div>
+                    <div class="card-colors">Outfit, #ce93d8</div>
+                </div>
+            </a>
+
+            <a href="v20/" class="card" data-theme="dark">
+                <div class="card-number">20</div>
+                <div class="card-content">
+                    <div class="card-title">Тёмно-бордовый</div>
+                    <div class="card-colors">Manrope, #ef5350</div>
+                </div>
+            </a>
+
+            <a href="v21/" class="card" data-theme="dark">
+                <div class="card-number">21</div>
+                <div class="card-content">
+                    <div class="card-title">Угольный</div>
+                    <div class="card-colors">Inter, #ffc107</div>
+                </div>
+            </a>
+
+            <a href="v22/" class="card" data-theme="dark">
+                <div class="card-number">22</div>
+                <div class="card-content">
+                    <div class="card-title">Тёмно-бирюзовый</div>
+                    <div class="card-colors">Plus Jakarta Sans, #26a69a</div>
+                </div>
+            </a>
+
+            <a href="v23/" class="card" data-theme="dark">
+                <div class="card-number">23</div>
+                <div class="card-content">
+                    <div class="card-title">Ночной синий</div>
+                    <div class="card-colors">Lexend, #64b5f6</div>
+                </div>
+            </a>
+
+            <a href="v24/" class="card" data-theme="dark">
+                <div class="card-number">24</div>
+                <div class="card-content">
+                    <div class="card-title">Тёмный шоколад</div>
+                    <div class="card-colors">Libre Baskerville, #d4a574</div>
+                </div>
+            </a>
+
+            <a href="v25/" class="card" data-theme="dark">
+                <div class="card-number">25</div>
+                <div class="card-content">
+                    <div class="card-title">Чёрный минимал</div>
+                    <div class="card-colors">Inter, #888888</div>
+                </div>
+            </a>
+
+            <a href="v26/" class="card" data-theme="special">
+                <div class="card-number">26</div>
+                <div class="card-content">
+                    <div class="card-title">Градиент сине-фиолетовый</div>
+                    <div class="card-colors">Poppins, gradient</div>
+                </div>
+            </a>
+
+            <a href="v27/" class="card" data-theme="special">
+                <div class="card-number">27</div>
+                <div class="card-content">
+                    <div class="card-title">Градиент оранжево-розовый</div>
+                    <div class="card-colors">Nunito, gradient</div>
+                </div>
+            </a>
+
+            <a href="v28/" class="card" data-theme="special">
+                <div class="card-number">28</div>
+                <div class="card-content">
+                    <div class="card-title">Двухцветный чёрно-белый</div>
+                    <div class="card-colors">Space Mono, #000000</div>
+                </div>
+            </a>
+
+            <a href="v29/" class="card" data-theme="special">
+                <div class="card-number">29</div>
+                <div class="card-content">
+                    <div class="card-title">Split-screen</div>
+                    <div class="card-colors">Sora, #6366f1</div>
+                </div>
+            </a>
+
+            <a href="v30/" class="card" data-theme="special">
+                <div class="card-number">30</div>
+                <div class="card-content">
+                    <div class="card-title">Карточный</div>
+                    <div class="card-colors">Inter, #3b82f6</div>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
